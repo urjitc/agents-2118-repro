@@ -1,0 +1,5 @@
+{
+	"name": "agents-2118-repro",
+	"main": "worker.mjs",
+	"compatibility_date": "2026-08-01"
+}

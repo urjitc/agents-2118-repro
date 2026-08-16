@@ -1,0 +1,13 @@
+{
+	"name": "agents-2118-repro",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"repro": "node repro.mjs",
+		"deploy": "wrangler deploy"
+	},
+	"dependencies": {
+		"partysocket": "1.3.0",
+		"ws": "8.21.3"
+	}
+}
